@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery Bootstrap</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="gallary.css">
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#">Apisit Jarusane</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#">หน้าแรก</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">ข้อมูล</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            เมนู
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">เกี่ยวกับเรา</a></li>
+            <li><a class="dropdown-item" href="#">หมวดสินค้า</a></li>
+            <li><a class="dropdown-item" href="#">บริการของเรา</a></li>
+          </ul>
+        </li>
+        <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="ค้นหา" aria-label="Search"/>
+        <button class="btn btn-outline-Warning" type="submit">ค้นหา</button>
+      </form>
+
+        <li class="nav-item">
+          <a class="nav-link" data-bs-toggle="modal" data-bs-target="#myModal" href="#">
+            ติดต่อ
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== GALLERY ===== -->
+<div class="container my-5">
+  <div class="row g-4 justify-content-center">
+
+    <div class="col-md-4 text-center overflow-hidden">
+      <img src="https://st.bigc-cs.com/cdn-cgi/image/format=webp,quality=90/public/media/catalog/product/96/88/8850987128196/8850987128196_2-20240703141858-.jpg"
+           class="custom-img">
+    </div>
+
+    <div class="col-md-4 text-center overflow-hidden">
+      <img src="https://www.sahapat.co.th/product/assets/uploads/img/product/image_th/20230411032520_90826C7B-0C9E-4DD6-B9F0-F102D765A788.jpg"
+           class="custom-img">
+    </div>
+
+    <div class="col-md-4 text-center overflow-hidden">
+      <img src="https://fit-d.com/image_webp/f?src=./uploads/food/bfcca01bd54c1cbd193556e715a1c165.jpg"
+           class="custom-img">
+    </div>
+
+    <div class="col-md-4 text-center overflow-hidden">
+      <img src="https://gourmetmarketthailand.com/_next/image?url=https%3A%2F%2Fmedia-stark.gourmetmarketthailand.com%2Fproducts%2Fcover%2F8850987142628-1.webp&w=1200&q=75"
+           class="custom-img">
+    </div>
+
+    <div class="col-md-4 text-center overflow-hidden">
+      <img src="https://media.allonline.7eleven.co.th/pdmain/356774-03-allonline-sm-v2.jpg"
+           class="custom-img">
+    </div>
+
+    <div class="col-md-4 text-center overflow-hidden">
+      <img src="https://st.bigc-cs.com/cdn-cgi/image/format=webp,quality=90/public/media/catalog/product/03/88/8851876200603/8851876200603_2-20240702114804-.jpg"
+           class="custom-img">
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== MODAL ===== -->
+<div class="modal fade" id="myModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">ติดต่อเรา</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label>E-mail</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label>ชื่อ</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label>เรื่อง</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label>รายละเอียด</label>
+            <textarea class="form-control" rows="4"></textarea>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-danger" data-bs-dismiss="modal">ยกเลิก</button>
+        <button class="btn btn-success">ส่งข้อมูล</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<footer class="custom-footer mt-5">
+  <div class="container text-center py-4">
+    <p class="mb-1">
+      &copy; 2026 <strong>Apisit Jarusane</strong>. All rights reserved.
+    </p>
+    <small>Design with Bootstrap 5</small>
+  </div>
+</footer>
+
+
+</body>
+</html>
